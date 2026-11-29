@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:12:26+00:00",
+  "generated_at": "2026-11-29T07:36:02+00:00",
   "providers": [
     {
       "slug": "pcloud",
@@ -126,7 +126,7 @@
       "name": "Backblaze",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 89,
+      "failure_streak": 90,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
@@ -136,7 +136,7 @@
       "name": "Backblaze Computer Backup",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 89,
+      "failure_streak": 90,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
@@ -294,11 +294,11 @@
     {
       "slug": "livedrive",
       "name": "LiveDrive",
-      "status": "no_price",
-      "note": "No price could be verified on the official page (client-rendered or no public price block). Left empty on purpose.",
+      "status": "ok",
+      "note": "",
       "failure_streak": 0,
       "priced_offers_before": 0,
-      "priced_offers_now": 0,
+      "priced_offers_now": 6,
       "alert": false
     }
   ]
