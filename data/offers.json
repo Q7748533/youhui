@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T07:36:02+00:00",
+    "generated_at": "2026-11-29T20:38:23+00:00",
     "data_month": "2026-11",
     "locale": "en-US",
     "currency": "USD",
@@ -9,7 +9,7 @@
     "providers_total": 30,
     "providers_with_price": 23,
     "providers_with_stale_price": 2,
-    "offers_total": 95,
+    "offers_total": 93,
     "rule": "prices come from official public pages only; unreadable prices are left out, never estimated"
   },
   "providers": [
@@ -779,12 +779,12 @@
       "outbound": "https://proton.me/drive/pricing",
       "offers": [
         {
-          "id": "proton-drive-200-gb-usd",
+          "id": "proton-drive-500-gb-vpn-usd",
           "provider": "Proton Drive",
           "provider_slug": "proton-drive",
-          "plan": "200 GB",
-          "title": "Proton Drive 200 GB",
-          "price": 4.99,
+          "plan": "500 GB + VPN",
+          "title": "Proton Drive 500 GB + VPN",
+          "price": 12.99,
           "currency": "USD",
           "offer_url": "https://proton.me/drive/pricing",
           "valid_until": null,
@@ -794,12 +794,12 @@
           "extraction": "heuristic"
         },
         {
-          "id": "proton-drive-500-gb-vpn-usd",
+          "id": "proton-drive-200-gb-usd",
           "provider": "Proton Drive",
           "provider_slug": "proton-drive",
-          "plan": "500 GB + VPN",
-          "title": "Proton Drive 500 GB + VPN",
-          "price": 12.99,
+          "plan": "200 GB",
+          "title": "Proton Drive 200 GB",
+          "price": 4.99,
           "currency": "USD",
           "offer_url": "https://proton.me/drive/pricing",
           "valid_until": null,
@@ -820,36 +820,6 @@
           "valid_until": null,
           "source_url": "https://proton.me/drive/pricing",
           "fetched_at": "2026-10-19T22:25:07+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "proton-drive-3-tb-usd",
-          "provider": "Proton Drive",
-          "provider_slug": "proton-drive",
-          "plan": "3 TB",
-          "title": "Proton Drive 3 TB",
-          "price": 29.99,
-          "currency": "USD",
-          "offer_url": "https://proton.me/drive/pricing",
-          "valid_until": null,
-          "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-11-27T21:23:28+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "proton-drive-1-tb-per-user-usd",
-          "provider": "Proton Drive",
-          "provider_slug": "proton-drive",
-          "plan": "1 TB per user",
-          "title": "Proton Drive 1 TB per user",
-          "price": 9.99,
-          "currency": "USD",
-          "offer_url": "https://proton.me/drive/pricing",
-          "valid_until": null,
-          "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-11-27T21:23:28+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         }
@@ -900,7 +870,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 90
+      "failure_streak": 91
     },
     {
       "name": "Backblaze Computer Backup",
@@ -945,7 +915,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 90
+      "failure_streak": 91
     },
     {
       "name": "Wasabi",
@@ -1097,32 +1067,32 @@
       "outbound": "https://www.dropbox.com/plans",
       "offers": [
         {
-          "id": "dropbox-for-teams-and-professionals-usd",
+          "id": "dropbox-standard-usd",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 9.99,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-11-29T07:35:46+00:00",
+          "fetched_at": "2026-11-29T20:38:08+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         },
         {
-          "id": "dropbox-for-teams-and-professionals-usd-month-user",
+          "id": "dropbox-standard-usd-month-user",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 15.0,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-11-29T07:35:46+00:00",
+          "fetched_at": "2026-11-29T20:38:08+00:00",
           "pricing_unit": "month/user",
           "extraction": "heuristic"
         },
@@ -1595,32 +1565,32 @@
       "outbound": "https://upcloud.com/products/object-storage/",
       "offers": [
         {
-          "id": "upcloud-250-gb-usd",
+          "id": "upcloud-250-gb-eur",
           "provider": "UpCloud",
           "provider_slug": "upcloud",
           "plan": "250 GB",
           "title": "UpCloud 250 GB",
           "price": 5.0,
-          "currency": "USD",
+          "currency": "EUR",
           "offer_url": "https://upcloud.com/products/object-storage/",
           "valid_until": null,
           "source_url": "https://upcloud.com/products/object-storage/",
-          "fetched_at": "2026-11-26T21:39:18+00:00",
+          "fetched_at": "2026-11-29T20:38:20+00:00",
           "pricing_unit": "month",
           "extraction": "dedicated"
         },
         {
-          "id": "upcloud-each-additional-250-gb-usd",
+          "id": "upcloud-each-additional-250-gb-eur",
           "provider": "UpCloud",
           "provider_slug": "upcloud",
           "plan": "Each additional 250 GB",
           "title": "UpCloud Each additional 250 GB",
           "price": 5.0,
-          "currency": "USD",
+          "currency": "EUR",
           "offer_url": "https://upcloud.com/products/object-storage/",
           "valid_until": null,
           "source_url": "https://upcloud.com/products/object-storage/",
-          "fetched_at": "2026-11-26T21:39:18+00:00",
+          "fetched_at": "2026-11-29T20:38:20+00:00",
           "pricing_unit": "month",
           "extraction": "dedicated"
         }
@@ -2181,17 +2151,17 @@
       "extraction": "dedicated"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd",
+      "id": "dropbox-standard-usd",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 9.99,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-11-29T07:35:46+00:00",
+      "fetched_at": "2026-11-29T20:38:08+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -2211,17 +2181,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd-month-user",
+      "id": "dropbox-standard-usd-month-user",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 15.0,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-11-29T07:35:46+00:00",
+      "fetched_at": "2026-11-29T20:38:08+00:00",
       "pricing_unit": "month/user",
       "extraction": "heuristic"
     },
@@ -2931,21 +2901,6 @@
       "extraction": "heuristic"
     },
     {
-      "id": "proton-drive-1-tb-per-user-usd",
-      "provider": "Proton Drive",
-      "provider_slug": "proton-drive",
-      "plan": "1 TB per user",
-      "title": "Proton Drive 1 TB per user",
-      "price": 9.99,
-      "currency": "USD",
-      "offer_url": "https://proton.me/drive/pricing",
-      "valid_until": null,
-      "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-11-27T21:23:28+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
-    },
-    {
       "id": "proton-drive-500-gb-vpn-usd",
       "provider": "Proton Drive",
       "provider_slug": "proton-drive",
@@ -2972,21 +2927,6 @@
       "valid_until": null,
       "source_url": "https://proton.me/drive/pricing",
       "fetched_at": "2026-10-19T22:25:07+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
-    },
-    {
-      "id": "proton-drive-3-tb-usd",
-      "provider": "Proton Drive",
-      "provider_slug": "proton-drive",
-      "plan": "3 TB",
-      "title": "Proton Drive 3 TB",
-      "price": 29.99,
-      "currency": "USD",
-      "offer_url": "https://proton.me/drive/pricing",
-      "valid_until": null,
-      "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-11-27T21:23:28+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -3111,32 +3051,32 @@
       "extraction": "heuristic"
     },
     {
-      "id": "upcloud-250-gb-usd",
+      "id": "upcloud-250-gb-eur",
       "provider": "UpCloud",
       "provider_slug": "upcloud",
       "plan": "250 GB",
       "title": "UpCloud 250 GB",
       "price": 5.0,
-      "currency": "USD",
+      "currency": "EUR",
       "offer_url": "https://upcloud.com/products/object-storage/",
       "valid_until": null,
       "source_url": "https://upcloud.com/products/object-storage/",
-      "fetched_at": "2026-11-26T21:39:18+00:00",
+      "fetched_at": "2026-11-29T20:38:20+00:00",
       "pricing_unit": "month",
       "extraction": "dedicated"
     },
     {
-      "id": "upcloud-each-additional-250-gb-usd",
+      "id": "upcloud-each-additional-250-gb-eur",
       "provider": "UpCloud",
       "provider_slug": "upcloud",
       "plan": "Each additional 250 GB",
       "title": "UpCloud Each additional 250 GB",
       "price": 5.0,
-      "currency": "USD",
+      "currency": "EUR",
       "offer_url": "https://upcloud.com/products/object-storage/",
       "valid_until": null,
       "source_url": "https://upcloud.com/products/object-storage/",
-      "fetched_at": "2026-11-26T21:39:18+00:00",
+      "fetched_at": "2026-11-29T20:38:20+00:00",
       "pricing_unit": "month",
       "extraction": "dedicated"
     },
