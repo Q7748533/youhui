@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:38:23+00:00",
+  "generated_at": "2026-11-30T08:33:29+00:00",
   "providers": [
     {
       "slug": "pcloud",
@@ -88,7 +88,7 @@
       "note": "",
       "failure_streak": 0,
       "priced_offers_before": 20,
-      "priced_offers_now": 20,
+      "priced_offers_now": 2,
       "alert": false
     },
     {
@@ -117,7 +117,7 @@
       "status": "ok",
       "note": "",
       "failure_streak": 0,
-      "priced_offers_before": 5,
+      "priced_offers_before": 3,
       "priced_offers_now": 3,
       "alert": false
     },
@@ -126,7 +126,7 @@
       "name": "Backblaze",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 91,
+      "failure_streak": 92,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
@@ -136,7 +136,7 @@
       "name": "Backblaze Computer Backup",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 91,
+      "failure_streak": 92,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
