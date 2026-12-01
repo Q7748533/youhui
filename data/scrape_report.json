@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:33:29+00:00",
+  "generated_at": "2026-12-01T02:20:39+00:00",
   "providers": [
     {
       "slug": "pcloud",
@@ -75,11 +75,11 @@
       "slug": "idrive",
       "name": "IDrive",
       "status": "ok",
-      "note": "",
-      "failure_streak": 0,
+      "note": "HTTP 202; first consecutive failure — records stay live until the next run confirms.",
+      "failure_streak": 1,
       "priced_offers_before": 6,
       "priced_offers_now": 6,
-      "alert": false
+      "alert": true
     },
     {
       "slug": "jottacloud",
@@ -87,7 +87,7 @@
       "status": "ok",
       "note": "",
       "failure_streak": 0,
-      "priced_offers_before": 20,
+      "priced_offers_before": 2,
       "priced_offers_now": 2,
       "alert": false
     },
@@ -118,7 +118,7 @@
       "note": "",
       "failure_streak": 0,
       "priced_offers_before": 3,
-      "priced_offers_now": 3,
+      "priced_offers_now": 5,
       "alert": false
     },
     {
@@ -126,7 +126,7 @@
       "name": "Backblaze",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 92,
+      "failure_streak": 93,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
@@ -136,7 +136,7 @@
       "name": "Backblaze Computer Backup",
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 92,
+      "failure_streak": 93,
       "priced_offers_before": 0,
       "priced_offers_now": 0,
       "alert": true
@@ -185,11 +185,11 @@
       "slug": "idrive-e2",
       "name": "IDrive e2",
       "status": "ok",
-      "note": "",
-      "failure_streak": 0,
+      "note": "HTTP 202; first consecutive failure — records stay live until the next run confirms.",
+      "failure_streak": 1,
       "priced_offers_before": 2,
       "priced_offers_now": 2,
-      "alert": false
+      "alert": true
     },
     {
       "slug": "apple-icloud",
