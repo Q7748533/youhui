@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T07:35:53+00:00",
+    "generated_at": "2026-12-04T07:59:36+00:00",
     "data_month": "2026-12",
     "locale": "en-US",
     "currency": "USD",
     "brand": "Cloud Storage Deals",
     "niche": "cloud-storage",
     "providers_total": 30,
-    "providers_with_price": 23,
+    "providers_with_price": 22,
     "providers_with_stale_price": 2,
-    "offers_total": 77,
+    "offers_total": 74,
     "rule": "prices come from official public pages only; unreadable prices are left out, never estimated"
   },
   "providers": [
@@ -53,70 +53,9 @@
       "source": "https://filen.io/pricing",
       "affiliate": "",
       "outbound": "https://filen.io/pricing",
-      "offers": [
-        {
-          "id": "filen-200-gib-eur",
-          "provider": "Filen",
-          "provider_slug": "filen",
-          "plan": "200 GiB",
-          "title": "Filen 200 GiB",
-          "price": 0.59,
-          "currency": "EUR",
-          "offer_url": "https://filen.io/pricing",
-          "valid_until": null,
-          "source_url": "https://filen.io/pricing",
-          "fetched_at": "2026-11-27T08:42:34+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "filen-500-gib-eur",
-          "provider": "Filen",
-          "provider_slug": "filen",
-          "plan": "500 GiB",
-          "title": "Filen 500 GiB",
-          "price": 1.19,
-          "currency": "EUR",
-          "offer_url": "https://filen.io/pricing",
-          "valid_until": null,
-          "source_url": "https://filen.io/pricing",
-          "fetched_at": "2026-11-27T08:42:34+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "filen-2-tib-eur",
-          "provider": "Filen",
-          "provider_slug": "filen",
-          "plan": "2 TiB",
-          "title": "Filen 2 TiB",
-          "price": 2.69,
-          "currency": "EUR",
-          "offer_url": "https://filen.io/pricing",
-          "valid_until": null,
-          "source_url": "https://filen.io/pricing",
-          "fetched_at": "2026-11-27T08:42:34+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "filen-10-tib-eur",
-          "provider": "Filen",
-          "provider_slug": "filen",
-          "plan": "10 TiB",
-          "title": "Filen 10 TiB",
-          "price": 11.99,
-          "currency": "EUR",
-          "offer_url": "https://filen.io/pricing",
-          "valid_until": null,
-          "source_url": "https://filen.io/pricing",
-          "fetched_at": "2026-11-27T08:42:34+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        }
-      ],
-      "status": "ok",
-      "note": ""
+      "offers": [],
+      "status": "no_price",
+      "note": "No price could be verified on the official page (client-rendered or no public price block). Left empty on purpose."
     },
     {
       "name": "Koofr",
@@ -297,8 +236,7 @@
         }
       ],
       "status": "ok",
-      "note": "HTTP 202; first consecutive failure — records stay live until the next run confirms.",
-      "failure_streak": 1
+      "note": ""
     },
     {
       "name": "Jottacloud",
@@ -555,32 +493,47 @@
           "extraction": "heuristic"
         },
         {
+          "id": "proton-drive-1-tb-usd",
+          "provider": "Proton Drive",
+          "provider_slug": "proton-drive",
+          "plan": "1 TB",
+          "title": "Proton Drive 1 TB",
+          "price": 7.99,
+          "currency": "USD",
+          "offer_url": "https://proton.me/drive/pricing",
+          "valid_until": null,
+          "source_url": "https://proton.me/drive/pricing",
+          "fetched_at": "2026-12-04T07:59:18+00:00",
+          "pricing_unit": "month",
+          "extraction": "heuristic"
+        },
+        {
           "id": "proton-drive-3-tb-usd",
           "provider": "Proton Drive",
           "provider_slug": "proton-drive",
           "plan": "3 TB",
           "title": "Proton Drive 3 TB",
+          "price": 19.99,
+          "currency": "USD",
+          "offer_url": "https://proton.me/drive/pricing",
+          "valid_until": null,
+          "source_url": "https://proton.me/drive/pricing",
+          "fetched_at": "2026-12-04T07:59:18+00:00",
+          "pricing_unit": "month",
+          "extraction": "heuristic"
+        },
+        {
+          "id": "proton-drive-3-tb-vpn-usd",
+          "provider": "Proton Drive",
+          "provider_slug": "proton-drive",
+          "plan": "3 TB + VPN",
+          "title": "Proton Drive 3 TB + VPN",
           "price": 29.99,
           "currency": "USD",
           "offer_url": "https://proton.me/drive/pricing",
           "valid_until": null,
           "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-12-01T02:20:20+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "proton-drive-1-tb-per-user-usd",
-          "provider": "Proton Drive",
-          "provider_slug": "proton-drive",
-          "plan": "1 TB per user",
-          "title": "Proton Drive 1 TB per user",
-          "price": 9.99,
-          "currency": "USD",
-          "offer_url": "https://proton.me/drive/pricing",
-          "valid_until": null,
-          "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-12-01T02:20:20+00:00",
+          "fetched_at": "2026-12-04T07:59:18+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         }
@@ -631,7 +584,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 95
+      "failure_streak": 96
     },
     {
       "name": "Backblaze Computer Backup",
@@ -676,7 +629,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 95
+      "failure_streak": 96
     },
     {
       "name": "Wasabi",
@@ -828,32 +781,32 @@
       "outbound": "https://www.dropbox.com/plans",
       "offers": [
         {
-          "id": "dropbox-for-teams-and-professionals-usd",
+          "id": "dropbox-standard-usd",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 9.99,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-03T07:35:39+00:00",
+          "fetched_at": "2026-12-04T07:59:21+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         },
         {
-          "id": "dropbox-for-teams-and-professionals-usd-month-user",
+          "id": "dropbox-standard-usd-month-user",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 15.0,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-03T07:35:39+00:00",
+          "fetched_at": "2026-12-04T07:59:21+00:00",
           "pricing_unit": "month/user",
           "extraction": "heuristic"
         },
@@ -916,8 +869,7 @@
         }
       ],
       "status": "ok",
-      "note": "HTTP 202; first consecutive failure — records stay live until the next run confirms.",
-      "failure_streak": 1
+      "note": ""
     },
     {
       "name": "Apple iCloud",
@@ -1913,17 +1865,17 @@
       "extraction": "dedicated"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd",
+      "id": "dropbox-standard-usd",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 9.99,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-03T07:35:39+00:00",
+      "fetched_at": "2026-12-04T07:59:21+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -1943,17 +1895,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd-month-user",
+      "id": "dropbox-standard-usd-month-user",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 15.0,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-03T07:35:39+00:00",
+      "fetched_at": "2026-12-04T07:59:21+00:00",
       "pricing_unit": "month/user",
       "extraction": "heuristic"
     },
@@ -1986,66 +1938,6 @@
       "fetched_at": "2026-10-20T15:01:21+00:00",
       "pricing_unit": "month",
       "extraction": "dedicated"
-    },
-    {
-      "id": "filen-200-gib-eur",
-      "provider": "Filen",
-      "provider_slug": "filen",
-      "plan": "200 GiB",
-      "title": "Filen 200 GiB",
-      "price": 0.59,
-      "currency": "EUR",
-      "offer_url": "https://filen.io/pricing",
-      "valid_until": null,
-      "source_url": "https://filen.io/pricing",
-      "fetched_at": "2026-11-27T08:42:34+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
-    },
-    {
-      "id": "filen-500-gib-eur",
-      "provider": "Filen",
-      "provider_slug": "filen",
-      "plan": "500 GiB",
-      "title": "Filen 500 GiB",
-      "price": 1.19,
-      "currency": "EUR",
-      "offer_url": "https://filen.io/pricing",
-      "valid_until": null,
-      "source_url": "https://filen.io/pricing",
-      "fetched_at": "2026-11-27T08:42:34+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
-    },
-    {
-      "id": "filen-2-tib-eur",
-      "provider": "Filen",
-      "provider_slug": "filen",
-      "plan": "2 TiB",
-      "title": "Filen 2 TiB",
-      "price": 2.69,
-      "currency": "EUR",
-      "offer_url": "https://filen.io/pricing",
-      "valid_until": null,
-      "source_url": "https://filen.io/pricing",
-      "fetched_at": "2026-11-27T08:42:34+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
-    },
-    {
-      "id": "filen-10-tib-eur",
-      "provider": "Filen",
-      "provider_slug": "filen",
-      "plan": "10 TiB",
-      "title": "Filen 10 TiB",
-      "price": 11.99,
-      "currency": "EUR",
-      "offer_url": "https://filen.io/pricing",
-      "valid_until": null,
-      "source_url": "https://filen.io/pricing",
-      "fetched_at": "2026-11-27T08:42:34+00:00",
-      "pricing_unit": "month",
-      "extraction": "heuristic"
     },
     {
       "id": "idrive-server-backup-usd",
@@ -2393,17 +2285,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "proton-drive-1-tb-per-user-usd",
+      "id": "proton-drive-1-tb-usd",
       "provider": "Proton Drive",
       "provider_slug": "proton-drive",
-      "plan": "1 TB per user",
-      "title": "Proton Drive 1 TB per user",
-      "price": 9.99,
+      "plan": "1 TB",
+      "title": "Proton Drive 1 TB",
+      "price": 7.99,
       "currency": "USD",
       "offer_url": "https://proton.me/drive/pricing",
       "valid_until": null,
       "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-12-01T02:20:20+00:00",
+      "fetched_at": "2026-12-04T07:59:18+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -2443,12 +2335,27 @@
       "provider_slug": "proton-drive",
       "plan": "3 TB",
       "title": "Proton Drive 3 TB",
+      "price": 19.99,
+      "currency": "USD",
+      "offer_url": "https://proton.me/drive/pricing",
+      "valid_until": null,
+      "source_url": "https://proton.me/drive/pricing",
+      "fetched_at": "2026-12-04T07:59:18+00:00",
+      "pricing_unit": "month",
+      "extraction": "heuristic"
+    },
+    {
+      "id": "proton-drive-3-tb-vpn-usd",
+      "provider": "Proton Drive",
+      "provider_slug": "proton-drive",
+      "plan": "3 TB + VPN",
+      "title": "Proton Drive 3 TB + VPN",
       "price": 29.99,
       "currency": "USD",
       "offer_url": "https://proton.me/drive/pricing",
       "valid_until": null,
       "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-12-01T02:20:20+00:00",
+      "fetched_at": "2026-12-04T07:59:18+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
