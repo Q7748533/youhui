@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T07:59:36+00:00",
+ "generated_at": "2026-12-04T20:56:11+00:00",
  "offers_priced": 74,
  "offers_stale": 4,
  "offers_total": 74,
@@ -161,13 +161,13 @@
    "month",
    false
   ],
-  "dropbox-standard-usd": [
+  "dropbox-for-teams-and-professionals-usd": [
    9.99,
    "USD",
    "month",
    false
   ],
-  "dropbox-standard-usd-month-user": [
+  "dropbox-for-teams-and-professionals-usd-month-user": [
    15.0,
    "USD",
    "month/user",
