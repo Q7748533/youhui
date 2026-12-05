@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T07:56:18+00:00",
+    "generated_at": "2026-12-05T20:36:18+00:00",
     "data_month": "2026-12",
     "locale": "en-US",
     "currency": "USD",
@@ -569,7 +569,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 98
+      "failure_streak": 99
     },
     {
       "name": "Backblaze Computer Backup",
@@ -614,7 +614,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 98
+      "failure_streak": 99
     },
     {
       "name": "Wasabi",
@@ -766,32 +766,32 @@
       "outbound": "https://www.dropbox.com/plans",
       "offers": [
         {
-          "id": "dropbox-for-teams-and-professionals-usd",
+          "id": "dropbox-standard-usd",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 9.99,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-04T20:55:58+00:00",
+          "fetched_at": "2026-12-05T20:36:05+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         },
         {
-          "id": "dropbox-for-teams-and-professionals-usd-month-user",
+          "id": "dropbox-standard-usd-month-user",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "For teams and professionals",
-          "title": "Dropbox For teams and professionals",
+          "plan": "Standard",
+          "title": "Dropbox Standard",
           "price": 15.0,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-04T20:55:58+00:00",
+          "fetched_at": "2026-12-05T20:36:05+00:00",
           "pricing_unit": "month/user",
           "extraction": "heuristic"
         },
@@ -1850,17 +1850,17 @@
       "extraction": "dedicated"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd",
+      "id": "dropbox-standard-usd",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 9.99,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-04T20:55:58+00:00",
+      "fetched_at": "2026-12-05T20:36:05+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -1880,17 +1880,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "dropbox-for-teams-and-professionals-usd-month-user",
+      "id": "dropbox-standard-usd-month-user",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "For teams and professionals",
-      "title": "Dropbox For teams and professionals",
+      "plan": "Standard",
+      "title": "Dropbox Standard",
       "price": 15.0,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-04T20:55:58+00:00",
+      "fetched_at": "2026-12-05T20:36:05+00:00",
       "pricing_unit": "month/user",
       "extraction": "heuristic"
     },
