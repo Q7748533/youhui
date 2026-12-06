@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:42:13+00:00",
+    "generated_at": "2026-12-06T20:37:32+00:00",
     "data_month": "2026-12",
     "locale": "en-US",
     "currency": "USD",
@@ -9,7 +9,7 @@
     "providers_total": 30,
     "providers_with_price": 22,
     "providers_with_stale_price": 2,
-    "offers_total": 73,
+    "offers_total": 74,
     "rule": "prices come from official public pages only; unreadable prices are left out, never estimated"
   },
   "providers": [
@@ -493,32 +493,47 @@
           "extraction": "heuristic"
         },
         {
+          "id": "proton-drive-1-tb-usd",
+          "provider": "Proton Drive",
+          "provider_slug": "proton-drive",
+          "plan": "1 TB",
+          "title": "Proton Drive 1 TB",
+          "price": 7.99,
+          "currency": "USD",
+          "offer_url": "https://proton.me/drive/pricing",
+          "valid_until": null,
+          "source_url": "https://proton.me/drive/pricing",
+          "fetched_at": "2026-12-06T20:37:14+00:00",
+          "pricing_unit": "month",
+          "extraction": "heuristic"
+        },
+        {
           "id": "proton-drive-3-tb-usd",
           "provider": "Proton Drive",
           "provider_slug": "proton-drive",
           "plan": "3 TB",
           "title": "Proton Drive 3 TB",
+          "price": 19.99,
+          "currency": "USD",
+          "offer_url": "https://proton.me/drive/pricing",
+          "valid_until": null,
+          "source_url": "https://proton.me/drive/pricing",
+          "fetched_at": "2026-12-06T20:37:14+00:00",
+          "pricing_unit": "month",
+          "extraction": "heuristic"
+        },
+        {
+          "id": "proton-drive-3-tb-vpn-usd",
+          "provider": "Proton Drive",
+          "provider_slug": "proton-drive",
+          "plan": "3 TB + VPN",
+          "title": "Proton Drive 3 TB + VPN",
           "price": 29.99,
           "currency": "USD",
           "offer_url": "https://proton.me/drive/pricing",
           "valid_until": null,
           "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-12-05T07:55:59+00:00",
-          "pricing_unit": "month",
-          "extraction": "heuristic"
-        },
-        {
-          "id": "proton-drive-1-tb-per-user-usd",
-          "provider": "Proton Drive",
-          "provider_slug": "proton-drive",
-          "plan": "1 TB per user",
-          "title": "Proton Drive 1 TB per user",
-          "price": 9.99,
-          "currency": "USD",
-          "offer_url": "https://proton.me/drive/pricing",
-          "valid_until": null,
-          "source_url": "https://proton.me/drive/pricing",
-          "fetched_at": "2026-12-05T07:55:59+00:00",
+          "fetched_at": "2026-12-06T20:37:14+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         }
@@ -569,7 +584,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 100
+      "failure_streak": 101
     },
     {
       "name": "Backblaze Computer Backup",
@@ -614,7 +629,7 @@
       ],
       "status": "stale",
       "note": "robots.txt disallows this path — skipped, not fetched.; retained 2 previously verified record(s) until the source is reachable again.",
-      "failure_streak": 100
+      "failure_streak": 101
     },
     {
       "name": "Wasabi",
@@ -766,32 +781,32 @@
       "outbound": "https://www.dropbox.com/plans",
       "offers": [
         {
-          "id": "dropbox-standard-usd",
+          "id": "dropbox-for-teams-and-professionals-usd",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "Standard",
-          "title": "Dropbox Standard",
+          "plan": "For teams and professionals",
+          "title": "Dropbox For teams and professionals",
           "price": 9.99,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-05T20:36:05+00:00",
+          "fetched_at": "2026-12-06T20:37:17+00:00",
           "pricing_unit": "month",
           "extraction": "heuristic"
         },
         {
-          "id": "dropbox-standard-usd-month-user",
+          "id": "dropbox-for-teams-and-professionals-usd-month-user",
           "provider": "Dropbox",
           "provider_slug": "dropbox",
-          "plan": "Standard",
-          "title": "Dropbox Standard",
+          "plan": "For teams and professionals",
+          "title": "Dropbox For teams and professionals",
           "price": 15.0,
           "currency": "USD",
           "offer_url": "https://www.dropbox.com/plans",
           "valid_until": null,
           "source_url": "https://www.dropbox.com/plans",
-          "fetched_at": "2026-12-05T20:36:05+00:00",
+          "fetched_at": "2026-12-06T20:37:17+00:00",
           "pricing_unit": "month/user",
           "extraction": "heuristic"
         },
@@ -1850,17 +1865,17 @@
       "extraction": "dedicated"
     },
     {
-      "id": "dropbox-standard-usd",
+      "id": "dropbox-for-teams-and-professionals-usd",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "Standard",
-      "title": "Dropbox Standard",
+      "plan": "For teams and professionals",
+      "title": "Dropbox For teams and professionals",
       "price": 9.99,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-05T20:36:05+00:00",
+      "fetched_at": "2026-12-06T20:37:17+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -1880,17 +1895,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "dropbox-standard-usd-month-user",
+      "id": "dropbox-for-teams-and-professionals-usd-month-user",
       "provider": "Dropbox",
       "provider_slug": "dropbox",
-      "plan": "Standard",
-      "title": "Dropbox Standard",
+      "plan": "For teams and professionals",
+      "title": "Dropbox For teams and professionals",
       "price": 15.0,
       "currency": "USD",
       "offer_url": "https://www.dropbox.com/plans",
       "valid_until": null,
       "source_url": "https://www.dropbox.com/plans",
-      "fetched_at": "2026-12-05T20:36:05+00:00",
+      "fetched_at": "2026-12-06T20:37:17+00:00",
       "pricing_unit": "month/user",
       "extraction": "heuristic"
     },
@@ -2270,17 +2285,17 @@
       "extraction": "heuristic"
     },
     {
-      "id": "proton-drive-1-tb-per-user-usd",
+      "id": "proton-drive-1-tb-usd",
       "provider": "Proton Drive",
       "provider_slug": "proton-drive",
-      "plan": "1 TB per user",
-      "title": "Proton Drive 1 TB per user",
-      "price": 9.99,
+      "plan": "1 TB",
+      "title": "Proton Drive 1 TB",
+      "price": 7.99,
       "currency": "USD",
       "offer_url": "https://proton.me/drive/pricing",
       "valid_until": null,
       "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-12-05T07:55:59+00:00",
+      "fetched_at": "2026-12-06T20:37:14+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
@@ -2320,12 +2335,27 @@
       "provider_slug": "proton-drive",
       "plan": "3 TB",
       "title": "Proton Drive 3 TB",
+      "price": 19.99,
+      "currency": "USD",
+      "offer_url": "https://proton.me/drive/pricing",
+      "valid_until": null,
+      "source_url": "https://proton.me/drive/pricing",
+      "fetched_at": "2026-12-06T20:37:14+00:00",
+      "pricing_unit": "month",
+      "extraction": "heuristic"
+    },
+    {
+      "id": "proton-drive-3-tb-vpn-usd",
+      "provider": "Proton Drive",
+      "provider_slug": "proton-drive",
+      "plan": "3 TB + VPN",
+      "title": "Proton Drive 3 TB + VPN",
       "price": 29.99,
       "currency": "USD",
       "offer_url": "https://proton.me/drive/pricing",
       "valid_until": null,
       "source_url": "https://proton.me/drive/pricing",
-      "fetched_at": "2026-12-05T07:55:59+00:00",
+      "fetched_at": "2026-12-06T20:37:14+00:00",
       "pricing_unit": "month",
       "extraction": "heuristic"
     },
