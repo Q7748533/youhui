@@ -1,9 +1,9 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T12:54:44+00:00",
- "offers_priced": 74,
+ "generated_at": "2026-12-18T22:05:19+00:00",
+ "offers_priced": 80,
  "offers_stale": 4,
- "offers_total": 74,
+ "offers_total": 80,
  "prices": {
   "apple-icloud-icloud-12tb-usd": [
    59.99,
@@ -233,10 +233,46 @@
    "month/server",
    false
   ],
+  "impossible-cloud-ai-native-storage-eur": [
+   7.99,
+   "EUR",
+   "month/tb",
+   false
+  ],
+  "impossible-cloud-managed-inference-eur": [
+   17.99,
+   "EUR",
+   "month/user",
+   false
+  ],
   "impossible-cloud-pay-as-you-go-eur": [
    7.99,
    "EUR",
    "month/tb",
+   false
+  ],
+  "impossible-cloud-per-seat-coming-soon-eur": [
+   17.99,
+   "EUR",
+   "month/user",
+   false
+  ],
+  "impossible-cloud-per-terabyte-billing-or-reserved-capacity-eur": [
+   7.99,
+   "EUR",
+   "month/tb",
+   false
+  ],
+  "impossible-cloud-per-token-eur": [
+   0.05,
+   "EUR",
+   "unknown",
+   false
+  ],
+  "impossible-cloud-priced-per-1m-tokens-eur": [
+   0.05,
+   "EUR",
+   "unknown",
    false
   ],
   "jottacloud-home-1-tb-nok": [
@@ -401,15 +437,15 @@
    "user/month",
    false
   ],
-  "upcloud-250-gb-usd": [
+  "upcloud-250-gb-eur": [
    5.0,
-   "USD",
+   "EUR",
    "month",
    false
   ],
-  "upcloud-each-additional-250-gb-usd": [
+  "upcloud-each-additional-250-gb-eur": [
    5.0,
-   "USD",
+   "EUR",
    "month",
    false
   ],
