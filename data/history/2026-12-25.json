@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T13:59:28+00:00",
+ "generated_at": "2026-12-25T23:00:31+00:00",
  "offers_priced": 80,
  "offers_stale": 4,
  "offers_total": 80,
@@ -437,15 +437,15 @@
    "user/month",
    false
   ],
-  "upcloud-250-gb-eur": [
+  "upcloud-250-gb-usd": [
    5.0,
-   "EUR",
+   "USD",
    "month",
    false
   ],
-  "upcloud-each-additional-250-gb-eur": [
+  "upcloud-each-additional-250-gb-usd": [
    5.0,
-   "EUR",
+   "USD",
    "month",
    false
   ],
