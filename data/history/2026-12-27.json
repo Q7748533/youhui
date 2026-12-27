@@ -1,9 +1,9 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T13:28:23+00:00",
- "offers_priced": 80,
+ "generated_at": "2026-12-27T22:23:03+00:00",
+ "offers_priced": 79,
  "offers_stale": 4,
- "offers_total": 80,
+ "offers_total": 79,
  "prices": {
   "apple-icloud-icloud-12tb-usd": [
    59.99,
@@ -155,28 +155,22 @@
    "month/gb",
    false
   ],
-  "dropbox-compare-plans-usd": [
-   9.99,
-   "USD",
-   "month",
-   false
-  ],
-  "dropbox-for-teams-and-professionals-usd": [
-   9.99,
-   "USD",
-   "month",
-   false
-  ],
-  "dropbox-for-teams-and-professionals-usd-month-user": [
-   15.0,
+  "dropbox-advanced-usd": [
+   24.0,
    "USD",
    "month/user",
    false
   ],
-  "filebase-additional-storage-usd": [
-   0.015,
+  "dropbox-plus-usd": [
+   9.99,
    "USD",
-   "month/gb",
+   "month",
+   false
+  ],
+  "dropbox-standard-usd": [
+   15.0,
+   "USD",
+   "month/user",
    false
   ],
   "filebase-pro-usd": [
