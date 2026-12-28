@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T06:48:09+00:00",
+ "generated_at": "2026-12-28T22:34:38+00:00",
  "offers_priced": 79,
  "offers_stale": 4,
  "offers_total": 79,
@@ -155,19 +155,19 @@
    "month/gb",
    false
   ],
-  "dropbox-compare-plans-usd": [
+  "dropbox-advanced-usd": [
+   24.0,
+   "USD",
+   "month/user",
+   false
+  ],
+  "dropbox-plus-usd": [
    9.99,
    "USD",
    "month",
    false
   ],
-  "dropbox-for-teams-and-professionals-usd": [
-   9.99,
-   "USD",
-   "month",
-   false
-  ],
-  "dropbox-for-teams-and-professionals-usd-month-user": [
+  "dropbox-standard-usd": [
    15.0,
    "USD",
    "month/user",
